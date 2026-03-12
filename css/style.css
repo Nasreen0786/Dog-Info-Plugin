@@ -1,0 +1,29 @@
+/* General Styles for Dog Breeds and Facts Front End*/
+.dog-breeds, .dog-facts {
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 800px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.dog-breeds ul, .dog-facts ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dog-breeds li, .dog-facts li {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    margin: 5px 0;
+    padding: 10px;
+    font-size: 1em;
+}
+@media (max-width: 768px) {
+    .dog-breeds, .dog-facts {
+        padding: 10px;
+        max-width: 100%;
+    }
+}
+
